@@ -1,0 +1,37 @@
+.Button_container{
+    display: flex;
+    flex-direction: row;
+
+}
+.primary_btn{
+
+    padding: 10px 10px;
+    font-size: 16px;
+    font-weight: 550;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    border: 0px;
+    align-items: center;
+    justify-content: center ;
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    width: 220px;
+}
+
+.secondary_btn{
+    padding: 10px 10px;
+    font-size: 16px;
+    font-weight: 550;
+    background-color: white;
+    color: black;
+    border-radius: 5px;
+    border: 0px;
+    align-items: center;
+    justify-content: center ;
+    display: flex;
+    gap: 8px;
+    width: 100%;
+    border: 1px solid black;
+}

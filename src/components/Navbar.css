@@ -1,0 +1,17 @@
+
+
+.Navbar_container{
+    height: 72px;
+    display: flex;
+    justify-content: end;
+    padding-right: 30px;
+
+}
+.Navbar_container ul {
+    display: flex;
+    list-style: none;
+    gap: 16px;
+    font-weight: 600;
+    font-size: 20px;
+
+}

@@ -1,0 +1,79 @@
+.Middle_container{
+    
+    padding-left:60px;
+    padding-right:60px;
+}
+.Middle_container h1{
+    font-size: 48px;
+    font-weight: 800;
+    padding: 0px;
+    margin: 0px;
+}
+.Middle_container p {
+    font-size: 16px;
+    font-weight: 600;
+    color: gray;
+    width: 90%;
+
+}
+.lower_content{
+    display: flex;
+    flex-direction: row;
+   
+}
+.left_content{
+    
+    width: 41.3%;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+}
+.upper_btn{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+.Primary_btn{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+.Secondary_btn{
+    width: 100%;
+}
+.Text_setting{
+    position: relative;
+    top: 12px;
+    left: 10px;
+    padding: 4px;
+    background-color: white;
+    display: flex;
+    width: max-content;
+}
+.input_field{
+    display: flex;
+    flex-direction: column;
+}
+.input_setting{
+    width: 99%;
+    height: 25px;
+    border: 1px solid gray;
+}
+.text_{
+    width: 99%;
+}
+.sub_btn{
+    display: flex;
+    justify-content: end;
+    
+}
+
+.right_content{
+   
+    width: 50%;
+}
+.img_setting{
+    height: 385px;
+    width: 100%;
+}
